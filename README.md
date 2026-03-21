@@ -27,6 +27,9 @@ Draped in a stunning, custom **Midnight Neon** dark theme, NexusBlog offers a pr
 
 *(A live look)*
 <img width="1832" height="882" alt="Screenshot 2026-03-19 222042" src="https://github.com/user-attachments/assets/943e6a1a-575f-47b0-93da-2315a809b800" />
+<img width="835" height="857" alt="Screenshot 2026-03-19 222055" src="https://github.com/user-attachments/assets/eadc0ff4-ad1c-4fa5-81bd-07510fdc4f49" />
+<img width="1835" height="869" alt="Screenshot 2026-03-19 223609" src="https://github.com/user-attachments/assets/9df6a754-33a3-4770-887b-c6e5422ec832" />
+<img width="1834" height="935" alt="Screenshot 2026-03-19 223624" src="https://github.com/user-attachments/assets/7ab8ff58-1311-4ff5-8839-1112c0816c22" />
 
 
 ---
