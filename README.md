@@ -25,8 +25,9 @@ Draped in a stunning, custom **Midnight Neon** dark theme, NexusBlog offers a pr
 
 ## 📸 Sneak Peek
 
-*(A live look at our homepage featuring the Midnight Neon aesthetics)*
-![NexusBlog Homepage](./screenshot.png)
+*(A live look)*
+<img width="1832" height="882" alt="Screenshot 2026-03-19 222042" src="https://github.com/user-attachments/assets/943e6a1a-575f-47b0-93da-2315a809b800" />
+
 
 ---
 
